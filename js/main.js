@@ -357,11 +357,12 @@ async function initSplitGithubProjects() {
         'securenotes': 'Sicurezza dei Dati',
         'world_happiness_report': 'Statistica e Analisi dei Dati',
         'citizenship_analysis': 'Machine Learning',
-        'gamestatsdashboard': 'Basi di dati 2'
+        'gamestatsdashboard': 'Basi di dati 2',
+        'emotionanalysis': 'Advanced tecniques of data science'
     };
 
     // Repos to be shown in the Released Apps section
-    const publicationsList = ['clock', 'insieme', 'avanzizero', 'tvtracker'];
+    const publicationsList = ['clock', 'insieme', 'avanzizero'];
 
     try {
         const allRepos = await fetchAllGithubRepos(username);
