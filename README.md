@@ -1,4 +1,4 @@
-# Yulia Dashchuk — Personal Portfolio
+# Personal Portfolio
 
 A responsive, multi-page personal portfolio website built with **HTML5**, **CSS3**, and **Vanilla JavaScript**. Designed with zero external build dependencies, the site showcases software engineering and data science projects—dynamically synchronized with the GitHub REST API—alongside photography, visual art, events, and creative writing.
 
