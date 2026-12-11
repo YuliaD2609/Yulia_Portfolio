@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Scrittura | Yulia</title>
+  <title data-i18n="title.writing">Scrittura | Yulia</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
     rel="stylesheet">
@@ -20,19 +20,19 @@
         <a href="index.html">Yulia</a>
       </div>
       <div class="nav-links">
-        <a href="about.html">About</a>
-        <a href="fotografia.html">Fotografia</a>
-        <a href="eventi.html">Eventi</a>
-        <a href="arte.html">Arte</a>
-        <a href="scrittura.html" style="color: var(--color-primary);">Scrittura</a>
-        <a href="progetti.html">Progetti</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="fotografia.html" data-i18n="nav.photography">Fotografia</a>
+        <a href="eventi.html" data-i18n="nav.events">Eventi</a>
+        <a href="arte.html" data-i18n="nav.art">Arte</a>
+        <a href="scrittura.html" style="color: var(--color-primary);" data-i18n="nav.writing">Scrittura</a>
+        <a href="progetti.html" data-i18n="nav.projects">Progetti</a>
       </div>
     </div>
   </nav>
 
   <section class="container" style="margin-top: var(--spacing-lg);">
-    <h1 class="fade-in" style="text-align: center;">Scrittura</h1>
-    <p class="fade-in"
+    <h1 class="fade-in" style="text-align: center;" data-i18n="writing.title">Scrittura</h1>
+    <p class="fade-in" data-i18n-html="writing.subtitle"
       style="text-align: center; max-width: 600px; margin: 0 auto var(--spacing-md); color: var(--color-text-light);">
       Immagini descritte a parole.
       <br>I miei testi e le mie partecipazioni ai concorsi letterari.
@@ -42,18 +42,18 @@
 
       <!-- Column 1: Writings -->
       <div class="fade-in">
-        <h2>I Miei Testi</h2>
+        <h2 data-i18n="writing.textsTitle">I Miei Testi</h2>
         <div class="writing-list">
           <div class="writing-item" style="padding: 0; overflow: hidden;">
             <img src="images/write/camera.png" alt="L'osservatrice silente"
               style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: var(--spacing-md);">
               <h3>L'osservatrice silente</h3>
-              <p>
+              <p data-i18n="writing.story1.desc">
                 Testo sul tema del consumare dal punto di vista di una candela che vede una relazione spegnersi,
                 man mano che la propria vita finisce. Scritto per il concorso Riaccendi Unisa 2024.
               </p>
-              <a href="scrittura-osservatrice.html"
+              <a href="scrittura-osservatrice.html" data-i18n-html="writing.readMore"
                 style="color: var(--color-primary); font-size: 0.9rem; margin-top: 10px; display: inline-block;">Leggi
                 tutto &rarr;</a>
             </div>
@@ -63,12 +63,12 @@
             <img src="images/write/vase.png" alt="Ricordi" style="width: 100%; height: 200px; object-fit: cover;">
             <div style="padding: var(--spacing-md);">
               <h3>Ricordi</h3>
-              <p>
+              <p data-i18n="writing.story2.desc">
                 Testo sul tema della soglia, raccontato da un malato di Alzheimer che vede
                 i propri ricordi scivolare via fra lucidità e oblio.
                 Scritto per il concorso Riaccendi Unisa 2025.
               </p>
-              <a href="scrittura-ricordi.html"
+              <a href="scrittura-ricordi.html" data-i18n-html="writing.readMore"
                 style="color: var(--color-primary); font-size: 0.9rem; margin-top: 10px; display: inline-block;">Leggi
                 tutto &rarr;</a>
             </div>
@@ -78,19 +78,19 @@
 
       <!-- Column 2: Competitions -->
       <div class="fade-in">
-        <h2>Concorsi & Premi</h2>
+        <h2 data-i18n="writing.contestsTitle">Concorsi & Premi</h2>
         <ul style="border-left: 1px solid var(--color-secondary); padding-left: var(--spacing-md);">
           <li style="margin-bottom: var(--spacing-md);">
             <h4>Riaccendi Unisa 2025</h4>
-            <p style="color: var(--color-text-light);">Secondo posto</p>
-            <p>Concorso creato da associazioni studentesche con la collaborazione della casa editrice Il Papavero, sul
+            <p style="color: var(--color-text-light);" data-i18n="writing.secondPlace">Secondo posto</p>
+            <p data-i18n="writing.contest1.desc">Concorso creato da associazioni studentesche con la collaborazione della casa editrice Il Papavero, sul
               tema
               della 'soglia'.</p>
           </li>
           <li style="margin-bottom: var(--spacing-md);">
             <h4>Riaccendi Unisa 2024</h4>
-            <p style="color: var(--color-text-light);">Secondo posto</p>
-            <p>Concorso creato da associazioni studentesche con la collaborazione della casa editrice Il Papavero, sul
+            <p style="color: var(--color-text-light);" data-i18n="writing.secondPlace">Secondo posto</p>
+            <p data-i18n="writing.contest2.desc">Concorso creato da associazioni studentesche con la collaborazione della casa editrice Il Papavero, sul
               tema del 'consumare'.</p>
           </li>
         </ul>
@@ -112,6 +112,7 @@
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 

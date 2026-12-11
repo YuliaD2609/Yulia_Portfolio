@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arte | Yulia</title>
+  <title data-i18n="title.art">Arte | Yulia</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
     rel="stylesheet">
@@ -46,29 +46,29 @@
         <a href="index.html">Yulia</a>
       </div>
       <div class="nav-links">
-        <a href="about.html">About</a>
-        <a href="fotografia.html">Fotografia</a>
-        <a href="eventi.html">Eventi</a>
-        <a href="arte.html" style="color: var(--color-primary);">Arte</a>
-        <a href="scrittura.html">Scrittura</a>
-        <a href="progetti.html">Progetti</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="fotografia.html" data-i18n="nav.photography">Fotografia</a>
+        <a href="eventi.html" data-i18n="nav.events">Eventi</a>
+        <a href="arte.html" style="color: var(--color-primary);" data-i18n="nav.art">Arte</a>
+        <a href="scrittura.html" data-i18n="nav.writing">Scrittura</a>
+        <a href="progetti.html" data-i18n="nav.projects">Progetti</a>
       </div>
     </div>
   </nav>
 
   <section class="container" style="margin-top: var(--spacing-lg);">
-    <h1 class="fade-in" style="text-align: center;">Arte</h1>
-    <p class="fade-in"
+    <h1 class="fade-in" style="text-align: center;" data-i18n="art.title">Arte</h1>
+    <p class="fade-in" data-i18n="art.subtitle"
       style="text-align: center; max-width: 600px; margin: 0 auto var(--spacing-md); color: var(--color-text-light);">
       Esplorazioni visive, ritratti, la realtà interpretata a modo mio.
     </p>
 
     <!-- Filters -->
     <div class="filters fade-in">
-      <button class="filter-btn active" onclick="filterGallery('disegno')">Disegno</button>
-      <button class="filter-btn" onclick="filterGallery('painting')">Pittura</button>
-      <button class="filter-btn" onclick="filterGallery('bnw')">Bianco e Nero</button>
-      <button class="filter-btn" onclick="filterGallery('unconventional')">Mixed media</button>
+      <button class="filter-btn active" data-filter="disegno" data-i18n="art.filter.drawing" onclick="filterGallery('disegno')">Disegno</button>
+      <button class="filter-btn" data-filter="painting" data-i18n="art.filter.painting" onclick="filterGallery('painting')">Pittura</button>
+      <button class="filter-btn" data-filter="bnw" data-i18n="art.filter.bnw" onclick="filterGallery('bnw')">Bianco e Nero</button>
+      <button class="filter-btn" data-filter="unconventional" data-i18n="art.filter.mixed" onclick="filterGallery('unconventional')">Mixed media</button>
     </div>
 
     <!-- Gallery -->
@@ -210,7 +210,7 @@
         <div class="gallery-item collab-item" style="pointer-events: none; border-radius: 0; background: transparent;">
           <img src="images/art/collab1.jpg" alt="Collaborazione"
             style="pointer-events: auto; border-radius: var(--radius-sm);" loading="lazy">
-          <span class="gallery-badge" style="bottom: 15px; right: 15px;">Collaborazione</span>
+          <span class="gallery-badge" style="bottom: 15px; right: 15px;" data-i18n="art.badge.collab">Collaborazione</span>
         </div>
       </div>
 
@@ -230,6 +230,7 @@
   </footer>
 
   <script src="js/gallery.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => { filterGallery('disegno'); });

@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fotografia | Yulia</title>
+  <title data-i18n="title.photography">Fotografia | Yulia</title>
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
     rel="stylesheet">
@@ -21,12 +21,12 @@
         <a href="index.html">Yulia</a>
       </div>
       <div class="nav-links">
-        <a href="about.html">About</a>
-        <a href="fotografia.html" style="color: var(--color-primary);">Fotografia</a>
-        <a href="eventi.html">Eventi</a>
-        <a href="arte.html">Arte</a>
-        <a href="scrittura.html">Scrittura</a>
-        <a href="progetti.html">Progetti</a>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="fotografia.html" style="color: var(--color-primary);" data-i18n="nav.photography">Fotografia</a>
+        <a href="eventi.html" data-i18n="nav.events">Eventi</a>
+        <a href="arte.html" data-i18n="nav.art">Arte</a>
+        <a href="scrittura.html" data-i18n="nav.writing">Scrittura</a>
+        <a href="progetti.html" data-i18n="nav.projects">Progetti</a>
       </div>
     </div>
   </nav>
@@ -39,8 +39,8 @@
         style="width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 2px solid var(--color-primary); box-shadow: var(--shadow-sm); flex-shrink: 0;">
       <!-- Text block -->
       <div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-        <h1 style="margin-bottom: 0.5rem;">Fotografia</h1>
-        <p style="max-width: 600px; margin: 0; color: var(--color-text-light);">
+        <h1 style="margin-bottom: 0.5rem;" data-i18n="photo.title">Fotografia</h1>
+        <p style="max-width: 600px; margin: 0; color: var(--color-text-light);" data-i18n="photo.subtitle">
           Scatti rubati, momenti eterni e prospettive uniche.
         </p>
       </div>
@@ -48,8 +48,8 @@
 
     <div class="foto-hero-buttons fade-in"
       style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-bottom: 2rem;">
-      <a href="eventi.html" class="cta-button secondary" style="margin-left: 0;">Area professionale</a>
-      <a href="https://www.instagram.com/yulia__photography/" target="_blank" class="cta-button">
+      <a href="eventi.html" class="cta-button secondary" style="margin-left: 0;" data-i18n="photo.proCta">Area professionale</a>
+      <a href="https://www.instagram.com/yulia__photography/" target="_blank" class="cta-button" data-i18n-html="photo.moreCta">
         Scopri di più &rarr;
       </a>
     </div>
@@ -89,12 +89,12 @@
     <div
       style="width: 150px; height: 3px; background-color: var(--color-primary); margin: 0 auto 3rem auto; border-radius: 2px;">
     </div>
-    <h2 style="text-align: center; margin-bottom: 3rem;">Viaggi</h2>
+    <h2 style="text-align: center; margin-bottom: 3rem;" data-i18n="photo.travels.title">Viaggi</h2>
 
     <!-- Croazia -->
     <div style="margin-bottom: var(--spacing-md);">
       <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 2rem;">
-        Croazia <span class="fi fi-hr" style="border-radius: 2px;"></span>
+        <span data-i18n="photo.country.croatia">Croazia</span> <span class="fi fi-hr" style="border-radius: 2px;"></span>
       </h3>
 
       <div class="viaggi-gallery"
@@ -127,7 +127,7 @@
     <!-- Russia -->
     <div style="margin-bottom: var(--spacing-md);">
       <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 2rem;">
-        Russia <span class="fi fi-ru" style="border-radius: 2px;"></span>
+        <span data-i18n="photo.country.russia">Russia</span> <span class="fi fi-ru" style="border-radius: 2px;"></span>
       </h3>
       <div class="viaggi-gallery"
         style="display: grid; grid-template-columns: 1fr 2fr; gap: 6px; max-width: 1400px; align-items: stretch;">
@@ -176,7 +176,7 @@
     <!-- Spagna -->
     <div style="margin-bottom: var(--spacing-md);">
       <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 2rem;">
-        Spagna <span class="fi fi-es" style="border-radius: 2px;"></span>
+        <span data-i18n="photo.country.spain">Spagna</span> <span class="fi fi-es" style="border-radius: 2px;"></span>
       </h3>
       <div class="viaggi-gallery"
         style="display: grid; grid-template-columns: 1fr 3fr; gap: 6px; max-width: 1300px; align-items: stretch;">
@@ -210,7 +210,7 @@
     <!-- Ungheria -->
     <div style="margin-bottom: var(--spacing-md);">
       <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 2rem;">
-        Ungheria <span class="fi fi-hu" style="border-radius: 2px;"></span>
+        <span data-i18n="photo.country.hungary">Ungheria</span> <span class="fi fi-hu" style="border-radius: 2px;"></span>
       </h3>
       <div class="viaggi-gallery"
         style="display: grid; grid-template-columns: 2fr 3fr; gap: 6px; max-width: 1400px; align-items: stretch;">
@@ -254,7 +254,7 @@
     <!-- Italia -->
     <div style="margin-bottom: var(--spacing-md);">
       <h3 style="display: flex; align-items: center; gap: 10px; margin-bottom: 2rem;">
-        Italia <span class="fi fi-it" style="border-radius: 2px;"></span>
+        <span data-i18n="photo.country.italy">Italia</span> <span class="fi fi-it" style="border-radius: 2px;"></span>
       </h3>
 
       <div class="viaggi-gallery"
@@ -307,6 +307,7 @@
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 

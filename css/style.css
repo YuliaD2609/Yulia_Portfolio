@@ -228,6 +228,7 @@ nav {
 
 .nav-links {
   display: flex;
+  align-items: center;
   gap: var(--spacing-md);
 }
 
@@ -252,6 +253,43 @@ nav {
 
 .nav-links a:hover::before {
   width: 100%;
+}
+
+/* Language Switcher */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 0.75rem;
+  border-left: 1px solid rgba(138, 106, 75, 0.25);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+.lang-switcher button {
+  background: none;
+  border: none;
+  padding: 2px 4px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
+  color: var(--color-text-light);
+  transition: color 0.2s ease;
+}
+
+.lang-switcher button:hover {
+  color: var(--color-primary);
+}
+
+.lang-switcher button.active {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.lang-switcher .lang-sep {
+  color: rgba(0, 0, 0, 0.25);
+  user-select: none;
 }
 
 /* =========================================
@@ -686,6 +724,11 @@ footer {
     letter-spacing: 0.02em;
   }
 
+  .lang-switcher {
+    padding-left: 0.5rem;
+    font-size: 0.75rem;
+  }
+
   /* Prevent overlapping of header on mobile */
   section.container,
   .hero {
@@ -733,6 +776,11 @@ footer {
 
   .nav-links a {
     font-size: 0.65rem;
+  }
+
+  .lang-switcher {
+    font-size: 0.65rem;
+    padding-left: 0.4rem;
   }
 
   /* Adjust height for very small screens */

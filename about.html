@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Me | Yulia</title>
+  <title data-i18n="title.about">About Me | Yulia</title>
   <!-- Fonts & CSS -->
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap"
@@ -46,18 +46,18 @@
         <a href="index.html">Yulia</a>
       </div>
       <div class="nav-links">
-        <a href="about.html" style="color: var(--color-primary);">About</a>
-        <a href="fotografia.html">Fotografia</a>
-        <a href="eventi.html">Eventi</a>
-        <a href="arte.html">Arte</a>
-        <a href="scrittura.html">Scrittura</a>
-        <a href="progetti.html">Progetti</a>
+        <a href="about.html" style="color: var(--color-primary);" data-i18n="nav.about">About</a>
+        <a href="fotografia.html" data-i18n="nav.photography">Fotografia</a>
+        <a href="eventi.html" data-i18n="nav.events">Eventi</a>
+        <a href="arte.html" data-i18n="nav.art">Arte</a>
+        <a href="scrittura.html" data-i18n="nav.writing">Scrittura</a>
+        <a href="progetti.html" data-i18n="nav.projects">Progetti</a>
       </div>
     </div>
   </nav>
 
   <section class="container" style="margin-top: var(--spacing-lg);">
-    <h1 class="fade-in">About Me</h1>
+    <h1 class="fade-in" data-i18n="about.title">About Me</h1>
 
     <div class="projects-grid about-grid" style="align-items: start;">
 
@@ -67,7 +67,7 @@
           style="width: 100%; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md); margin-bottom: var(--spacing-md);">
 
         <!-- Skills Section -->
-        <h3 style="margin-top: var(--spacing-md); font-size: 1.5rem;">Competenze</h3>
+        <h3 style="margin-top: var(--spacing-md); font-size: 1.5rem;" data-i18n="about.skills.title">Competenze</h3>
 
         <div class="skills-container" style="flex-direction: column; gap: 1rem;">
           <!-- Hard Skills -->
@@ -116,27 +116,27 @@
             <div class="skills-grid" style="grid-template-columns: repeat(3, 1fr); gap: 15px;">
               <div class="skill-item">
                 <i class="fas fa-users" style="color: var(--color-primary); font-size: 2rem;"></i>
-                <span style="font-size: 0.8rem;">Lavoro di gruppo</span>
+                <span style="font-size: 0.8rem;" data-i18n="about.skills.teamwork">Lavoro di gruppo</span>
               </div>
               <div class="skill-item">
                 <i class="fas fa-lightbulb" style="color: var(--color-primary); font-size: 2rem;"></i>
-                <span style="font-size: 0.8rem;">Problem Solving</span>
+                <span style="font-size: 0.8rem;" data-i18n="about.skills.problemSolving">Problem Solving</span>
               </div>
               <div class="skill-item">
                 <i class="fas fa-clock" style="color: var(--color-primary); font-size: 2rem;"></i>
-                <span style="font-size: 0.8rem; text-align: center; display: block;">Gestione del tempo</span>
+                <span style="font-size: 0.8rem; text-align: center; display: block;" data-i18n="about.skills.timeManagement">Gestione del tempo</span>
               </div>
               <div class="skill-item">
                 <i class="fas fa-comments" style="color: var(--color-primary); font-size: 2rem;"></i>
-                <span style="font-size: 0.8rem;">Comunicazione</span>
+                <span style="font-size: 0.8rem;" data-i18n="about.skills.communication">Comunicazione</span>
               </div>
               <div class="skill-item">
                 <i class="fas fa-paint-brush" style="color: var(--color-primary); font-size: 2rem;"></i>
-                <span style="font-size: 0.8rem;">Creatività</span>
+                <span style="font-size: 0.8rem;" data-i18n="about.skills.creativity">Creatività</span>
               </div>
               <div class="skill-item">
                 <i class="fas fa-user-tie" style="color: var(--color-primary); font-size: 2rem;"></i>
-                <span style="font-size: 0.8rem;">Leadership</span>
+                <span style="font-size: 0.8rem;" data-i18n="about.skills.leadership">Leadership</span>
               </div>
             </div>
           </div>
@@ -144,7 +144,7 @@
 
         <!-- Languages Section (Inside Left Column) -->
         <div style="margin-top: var(--spacing-md);">
-          <h4 style="font-size: 1.2rem; margin-bottom: 20px;">Lingue</h4>
+          <h4 style="font-size: 1.2rem; margin-bottom: 20px;" data-i18n="about.languages.title">Lingue</h4>
           <div style="display: flex; gap: 20px; flex-wrap: wrap;">
 
             <!-- Italiano -->
@@ -152,9 +152,9 @@
               style="background: white; padding: 15px; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid #009246; flex: 1; min-width: 140px; transition: transform 0.3s ease;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 5px;">
                 <span class="fi fi-it" style="font-size: 1.5rem; border-radius: 4px;"></span>
-                <h5 style="margin: 0; font-size: 1rem;">Italiano</h5>
+                <h5 style="margin: 0; font-size: 1rem;" data-i18n="about.languages.it">Italiano</h5>
               </div>
-              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;">Madrelingua</p>
+              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;" data-i18n="about.languages.native">Madrelingua</p>
               <div style="width: 100%; height: 6px; background: #eee; margin-top: 10px; border-radius: 3px;">
                 <div style="width: 100%; height: 100%; background: #009246; border-radius: 3px;"></div>
               </div>
@@ -165,9 +165,9 @@
               style="background: white; padding: 15px; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid #0039A6; flex: 1; min-width: 140px; transition: transform 0.3s ease;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 5px;">
                 <span class="fi fi-ru" style="font-size: 1.5rem; border-radius: 4px;"></span>
-                <h5 style="margin: 0; font-size: 1rem;">Russo</h5>
+                <h5 style="margin: 0; font-size: 1rem;" data-i18n="about.languages.ru">Russo</h5>
               </div>
-              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;">Madrelingua</p>
+              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;" data-i18n="about.languages.native">Madrelingua</p>
               <div style="width: 100%; height: 6px; background: #eee; margin-top: 10px; border-radius: 3px;">
                 <div style="width: 100%; height: 100%; background: #DA291C; border-radius: 3px;"></div>
               </div>
@@ -178,9 +178,9 @@
               style="background: white; padding: 15px; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid #C8102E; flex: 1; min-width: 140px; transition: transform 0.3s ease;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 5px;">
                 <span class="fi fi-gb" style="font-size: 1.5rem; border-radius: 4px;"></span>
-                <h5 style="margin: 0; font-size: 1rem;">Inglese</h5>
+                <h5 style="margin: 0; font-size: 1rem;" data-i18n="about.languages.en">Inglese</h5>
               </div>
-              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;">Fluente</p>
+              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;" data-i18n="about.languages.fluent">Fluente</p>
               <div style="width: 100%; height: 6px; background: #eee; margin-top: 10px; border-radius: 3px;">
                 <div style="width: 90%; height: 100%; background: #012169; border-radius: 3px;"></div>
               </div>
@@ -191,9 +191,9 @@
               style="background: white; padding: 15px; border-radius: 12px; box-shadow: var(--shadow-sm); border-left: 4px solid #AA151B; flex: 1; min-width: 140px; transition: transform 0.3s ease;">
               <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 5px;">
                 <span class="fi fi-es" style="font-size: 1.5rem; border-radius: 4px;"></span>
-                <h5 style="margin: 0; font-size: 1rem;">Spagnolo</h5>
+                <h5 style="margin: 0; font-size: 1rem;" data-i18n="about.languages.es">Spagnolo</h5>
               </div>
-              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;">Intermedio</p>
+              <p style="font-size: 0.8rem; color: var(--color-text-light); margin: 0;" data-i18n="about.languages.intermediate">Intermedio</p>
               <div style="width: 100%; height: 6px; background: #eee; margin-top: 10px; border-radius: 3px;">
                 <div style="width: 50%; height: 100%; background: #F1BF00; border-radius: 3px;"></div>
               </div>
@@ -204,23 +204,23 @@
 
       <!-- Right Column (Main Content) -->
       <div class="fade-in">
-        <h2>Chi Sono</h2>
-        <p style="margin-bottom: var(--spacing-sm);">
+        <h2 data-i18n="about.bio.title">Chi Sono</h2>
+        <p style="margin-bottom: var(--spacing-sm);" data-i18n-html="about.bio.p1">
           Sono Yulia, ho <span id="age">--</span> anni e sono appassionata di informatica
           e di arte, nonostante questi mondi sembrino completamente opposti.
         </p>
-        <p style="margin-bottom: var(--spacing-sm);">
+        <p style="margin-bottom: var(--spacing-sm);" data-i18n="about.bio.p2">
           Mi piace prendere l'iniziativa e vivere nuove esperienze impegnandomi per raggiungere i miei obiettivi.
           Tendo a non fermarmi fino a che non ottengo i risultati che desidero, e combatto per ciò in cui credo.
         </p>
-        <p style="margin-bottom: var(--spacing-md);">
+        <p style="margin-bottom: var(--spacing-md);" data-i18n="about.bio.p3">
           Oltre alla passione per la conoscenza, amo viaggiare, provare nuove cose e praticare sport. Mi piace
           immergermi nell'arte in
           tutte
           le sue forme e mi dedico alla produzione artistica con vari mezzi. Sono un'appassionata di lettura e
           scrittura, partecipando a vari concorsi e vantando un'ampia biblioteca personale. </p>
 
-        <h3>Istruzione e Formazione</h3>
+        <h3 data-i18n="about.edu.title">Istruzione e Formazione</h3>
         <p style="margin-bottom: var(--spacing-md);">
           <a href="https://www.linkedin.com/in/yulia-dashchuk" target="_blank"
             style="display: inline-flex; align-items: center; gap: 8px; color: var(--color-primary); text-decoration: none; font-weight: 600;">
@@ -229,44 +229,54 @@
         </p>
         <div class="timeline">
           <div class="timeline-item">
-            <h4>Laurea Magistrale in Data Science e Machine Learning</h4>
-            <span style="color: var(--color-text-light);">23/10/2025 – Attuale | Università degli Studi di
+            <h4 data-i18n="about.edu.mscTitle">Laurea Magistrale in Data Science e Machine Learning</h4>
+            <span style="color: var(--color-text-light);" data-i18n="about.edu.mscDate">23/10/2025 – Attuale | Università degli Studi di
               Salerno</span>
-            <p>Corso di Laurea Magistrale in Informatica.</p>
+            <p data-i18n="about.edu.mscDesc">Corso di Laurea Magistrale in Informatica.</p>
           </div>
           <div class="timeline-item">
-            <h4>Laurea Triennale in Informatica</h4>
-            <span style="color: var(--color-text-light);">2022 – 2025 | Università degli Studi di Salerno</span>
-            <p>Voto finale: 110L. <br>Tesi: Analisi dell’influenza della lingua nel riconoscimento dinamico delle
+            <h4 data-i18n="about.edu.codingGirlsTitle">Coding Girls</h4>
+            <span style="color: var(--color-text-light);" data-i18n="about.edu.codingGirlsDate">2026 | Università degli Studi di Salerno</span>
+            <p data-i18n="about.edu.codingGirlsDesc">Ho tenuto workshop pratici sui fondamenti dell'informatica e sull'Intelligenza Artificiale per classi delle scuole superiori, traducendo concetti tecnici complessi in moduli accessibili e rafforzando le capacità di mentorship e comunicazione.</p>
+          </div>
+          <div class="timeline-item">
+            <h4 data-i18n="about.edu.bscTitle">Laurea Triennale in Informatica</h4>
+            <span style="color: var(--color-text-light);" data-i18n="about.edu.bscDate">2022 – 2025 | Università degli Studi di Salerno</span>
+            <p data-i18n-html="about.edu.bscDesc">Voto finale: 110L. <br>Tesi: Analisi dell’influenza della lingua nel riconoscimento dinamico delle
               emozioni facciali mediante modello bidirezionale CNN-LSTM.</p>
           </div>
           <div class="timeline-item">
-            <h4>Diploma di Scuola Superiore</h4>
-            <span style="color: var(--color-text-light);">2017 – 2022 | Liceo Statale "Paolo Emilio Imbriani"
+            <h4 data-i18n="about.edu.hsTitle">Diploma di Scuola Superiore</h4>
+            <span style="color: var(--color-text-light);" data-i18n="about.edu.hsDate">2017 – 2022 | Liceo Statale "Paolo Emilio Imbriani"
               (Avellino)</span>
-            <p>Liceo Scientifico opzione Scienze Applicate. <br>Voto finale: 100/100.</p>
+            <p data-i18n-html="about.edu.hsDesc">Liceo Scientifico opzione Scienze Applicate. <br>Voto finale: 100/100.</p>
+          </div>
+          <div class="timeline-item">
+            <h4 data-i18n="about.edu.codingGirlsTitle">Coding Girls</h4>
+            <span style="color: var(--color-text-light);" data-i18n="about.edu.codingGirlsDate">2026 | Università degli Studi di Salerno</span>
+            <p data-i18n="about.edu.codingGirlsDesc">Ho tenuto workshop pratici sui fondamenti dell'informatica e sull'Intelligenza Artificiale per classi delle scuole superiori, traducendo concetti tecnici complessi in moduli accessibili e rafforzando le capacità di mentorship e comunicazione.</p>
           </div>
         </div>
 
         <!-- Projects Section (Inside Right Column) -->
-        <h3 style="margin-top: var(--spacing-md); margin-left: calc(10px + var(--spacing-md));">Visualizza i miei
+        <h3 style="margin-top: var(--spacing-md); margin-left: calc(10px + var(--spacing-md));" data-i18n="about.projects.title">Visualizza i miei
           progetti</h3>
         <div
           style="display: flex; gap: 1rem; margin-top: var(--spacing-sm); flex-wrap: wrap; margin-left: calc(10px + var(--spacing-md));">
-          <a href="https://github.com/YuliaD2609" target="_blank" class="cta-button"
+          <a href="https://github.com/YuliaD2609" target="_blank" class="cta-button" data-i18n-html="about.projects.github"
             style="display: inline-flex; align-items: center; gap: 10px; margin-top: 0;">
             <i class="fab fa-github"></i> Il mio GitHub
           </a>
-          <a href="progetti.html" class="cta-button secondary" style="margin-left: 0; margin-top: 0;">
+          <a href="progetti.html" class="cta-button secondary" style="margin-left: 0; margin-top: 0;" data-i18n-html="about.projects.cta">
             Vai ai Progetti &rarr;
           </a>
         </div>
 
         <!-- Erasmus Section (Inside Right Column) -->
-        <h3 style="margin-top: var(--spacing-md);">Il mio Erasmus</h3>
+        <h3 style="margin-top: var(--spacing-md);" data-i18n="about.erasmus.title">Il mio Erasmus</h3>
         <div class="timeline">
           <div class="timeline-item">
-            <h4>Universitat de Girona - Spagna</h4>
+            <h4 data-i18n="about.erasmus.uni">Universitat de Girona - Spagna</h4>
             <span style="color: var(--color-text-light);">10/2026 - 02/2027</span>
             <p>Master in Intelligent Robotic Systems</p>
           </div>
@@ -305,6 +315,7 @@
     </div>
   </footer>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 

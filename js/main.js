@@ -1,27 +1,28 @@
 
+function t(key, fallback = '') {
+    return (window.i18n && typeof window.i18n.t === 'function')
+        ? (window.i18n.t(key) || fallback)
+        : fallback;
+}
+
 // Gallery Filter Logic
 function filterGallery(category) {
     const items = document.querySelectorAll('[data-category]');
     const buttons = document.querySelectorAll('.filter-btn');
 
-    // Update buttons
+    // Update buttons using language-independent data-filter attribute
     buttons.forEach(btn => {
-        if (btn.innerText.toLowerCase().includes(category === 'bnw' ? 'bianco' : category === 'unconventional' ? 'media' : category === 'painting' ? 'pittura' : 'tutti')) {
-            btn.classList.add('active');
+        const filter = btn.getAttribute('data-filter');
+        if (filter) {
+            btn.classList.toggle('active', filter === category);
         } else {
             btn.classList.remove('active');
+            if (category === 'all' && btn.innerText === 'Tutti') btn.classList.add('active');
+            if (category === 'painting' && btn.innerText === 'Pittura') btn.classList.add('active');
+            if (category === 'bnw' && btn.innerText === 'Bianco e Nero') btn.classList.add('active');
+            if (category === 'unconventional' && btn.innerText === 'Media Non Convenzionali') btn.classList.add('active');
+            if (category === 'disegno' && btn.innerText === 'Disegno') btn.classList.add('active');
         }
-        // Simpler check based on click event usually better, but here we use the category arg
-        // Just resetting all and setting active based on the clicked element would be passed in, but I'm passing string.
-        // Let's rely on the onclick updating the UI? No, I need to do it here.
-        // I will fix the active class logic to be simpler: clear all, set matching text or attribute?
-        // Actually, I'll pass `this` in the HTML usually. But for now let's just match roughly or simpler:
-        btn.classList.remove('active');
-        if (category === 'all' && btn.innerText === 'Tutti') btn.classList.add('active');
-        if (category === 'painting' && btn.innerText === 'Pittura') btn.classList.add('active');
-        if (category === 'bnw' && btn.innerText === 'Bianco e Nero') btn.classList.add('active');
-        if (category === 'unconventional' && btn.innerText === 'Media Non Convenzionali') btn.classList.add('active');
-        if (category === 'disegno' && btn.innerText === 'Disegno') btn.classList.add('active');
     });
 
     // Filter items
@@ -36,6 +37,19 @@ function filterGallery(category) {
     });
 }
 
+function renderProjectsSections() {
+    // Check which projects container exists
+    if (document.getElementById('github-projects')) {
+        // Home page: show only specific featured repos (fetched fresh every page load)
+        const featuredRepos = ['Insieme', 'AvanziZero'];
+        initGithubProjects(2, 'github-projects', true, true, featuredRepos);
+    }
+    if (document.getElementById('university-projects-container') && document.getElementById('personal-projects-container')) {
+        // Progetti page: fetch ALL repos fresh, divide them into university and personal
+        initSplitGithubProjects();
+    }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
     initDynamicAge();
@@ -43,17 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initUrgentBanner();
     initLogoFont();
     initVisitorCounter();
-
-    // Check which projects container exists
-    if (document.getElementById('github-projects')) {
-        // Home page: show only specific featured repos (fetched fresh every page load)
-        const featuredRepos = ['FarFromHome', 'SecureNotes', 'Clock'];
-        initGithubProjects(3, 'github-projects', true, false, featuredRepos);
-    }
-    if (document.getElementById('university-projects-container') && document.getElementById('personal-projects-container')) {
-        // Progetti page: fetch ALL repos fresh, divide them into university and personal
-        initSplitGithubProjects();
-    }
+    renderProjectsSections();
 
     // Initialize Instagram (functions internally checks for container existence)
     if (typeof initInstagramFeed === 'function') {
@@ -61,6 +65,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     updateCopyrightYear();
+});
+
+document.addEventListener('languageChanged', () => {
+    initDynamicAge();
+    renderProjectsSections();
 });
 
 /* =========================================
@@ -75,7 +84,7 @@ function initVisitorCounter() {
     // Permette di ignorare manualmente aggiungendo ?ignoreme (per quando visiti il sito live)
     if (window.location.search.includes('ignoreme')) {
         localStorage.setItem('yulia_ignore_visit', 'true');
-        alert("Perfetto! Le tue visite dal sito live su questo browser non verranno più contate.");
+        alert(t('visitor.ignoreAlert', "Perfetto! Le tue visite dal sito live su questo browser non verranno più contate."));
     }
 
     const shouldIgnore = localStorage.getItem('yulia_ignore_visit') === 'true';
@@ -273,7 +282,7 @@ async function initGithubProjects(limit = 4, containerId = 'github-projects', hi
         projectsContainer.innerHTML = '';
 
         if (allRepos.length === 0) {
-            projectsContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
+            projectsContainer.innerHTML = `<p>${t('github.none', 'Nessun progetto trovato.')}</p>`;
             return;
         }
 
@@ -318,13 +327,13 @@ async function initGithubProjects(limit = 4, containerId = 'github-projects', hi
 
             card.innerHTML = `
                 <h3 style="margin:0 0 0.5rem;">${repo.name}</h3>
-                <p style="flex:1;margin:0 0 1rem;">${repo.description || 'Nessuna descrizione disponibile.'}</p>
+                <p style="flex:1;margin:0 0 1rem;">${repo.description || t('github.noDesc', 'Nessuna descrizione disponibile.')}</p>
                 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:auto;">
                     <div style="display:flex;align-items:center;gap:10px;">
                         ${langBadge}
                         ${starCount}
                     </div>
-                    <a href="${repo.html_url}" target="_blank" style="color:var(--color-primary);font-weight:bold;white-space:nowrap;">Visualizza &rarr;</a>
+                    <a href="${repo.html_url}" target="_blank" style="color:var(--color-primary);font-weight:bold;white-space:nowrap;">${t('github.view', 'Visualizza &rarr;')}</a>
                 </div>
             `;
 
@@ -333,12 +342,12 @@ async function initGithubProjects(limit = 4, containerId = 'github-projects', hi
         });
 
         if (displayed === 0) {
-            projectsContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
+            projectsContainer.innerHTML = `<p>${t('github.none', 'Nessun progetto trovato.')}</p>`;
         }
 
     } catch (error) {
         console.error('Error fetching GitHub repos:', error);
-        projectsContainer.innerHTML = '<p>Impossibile caricare i progetti in questo momento.</p>';
+        projectsContainer.innerHTML = `<p>${t('github.error', 'Impossibile caricare i progetti in questo momento.')}</p>`;
     }
 }
 
@@ -372,9 +381,10 @@ async function initSplitGithubProjects() {
         if (pubContainer) pubContainer.innerHTML = '';
 
         if (allRepos.length === 0) {
-            uniContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
-            persContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
-            if (pubContainer) pubContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
+            const noneMsg = `<p>${t('github.none', 'Nessun progetto trovato.')}</p>`;
+            uniContainer.innerHTML = noneMsg;
+            persContainer.innerHTML = noneMsg;
+            if (pubContainer) pubContainer.innerHTML = noneMsg;
             return;
         }
 
@@ -389,7 +399,7 @@ async function initSplitGithubProjects() {
             const repoNameLower = repo.name.toLowerCase();
             const isUniProject = uniProjectsMap.hasOwnProperty(repoNameLower);
             const isPublication = publicationsList.includes(repoNameLower);
-            const bannerLabel = isUniProject ? uniProjectsMap[repoNameLower] : '';
+            const bannerLabel = isUniProject ? t(`github.course.${repoNameLower}`, uniProjectsMap[repoNameLower]) : '';
 
             const langColor = LANG_COLORS[repo.language] || LANG_COLORS['default'];
             const langBadge = repo.language
@@ -419,13 +429,13 @@ async function initSplitGithubProjects() {
             card.innerHTML = `
                 ${titleHTML}
                 ${badgeHTML}
-                <p style="flex:1;margin:0 0 0.5rem;">${repo.description || 'Nessuna descrizione disponibile.'}</p>
+                <p style="flex:1;margin:0 0 0.5rem;">${repo.description || t('github.noDesc', 'Nessuna descrizione disponibile.')}</p>
                 <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:auto;">
                     <div style="display:flex;align-items:center;gap:10px;">
                         ${langBadge}
                         ${starCount}
                     </div>
-                    <a href="${repo.html_url}" target="_blank" style="color:var(--color-primary);font-weight:bold;white-space:nowrap;">Visualizza &rarr;</a>
+                    <a href="${repo.html_url}" target="_blank" style="color:var(--color-primary);font-weight:bold;white-space:nowrap;">${t('github.view', 'Visualizza &rarr;')}</a>
                 </div>
             `;
 
@@ -441,15 +451,17 @@ async function initSplitGithubProjects() {
             }
         });
 
-        if (uniCount === 0) uniContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
-        if (persCount === 0) persContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
-        if (pubContainer && pubCount === 0) pubContainer.innerHTML = '<p>Nessun progetto trovato.</p>';
+        const noneMsg = `<p>${t('github.none', 'Nessun progetto trovato.')}</p>`;
+        if (uniCount === 0) uniContainer.innerHTML = noneMsg;
+        if (persCount === 0) persContainer.innerHTML = noneMsg;
+        if (pubContainer && pubCount === 0) pubContainer.innerHTML = noneMsg;
 
     } catch (error) {
         console.error('Error fetching GitHub repos:', error);
-        uniContainer.innerHTML = '<p>Impossibile caricare i progetti in questo momento.</p>';
-        persContainer.innerHTML = '<p>Impossibile caricare i progetti in questo momento.</p>';
-        if (pubContainer) pubContainer.innerHTML = '<p>Impossibile caricare i progetti in questo momento.</p>';
+        const errMsg = `<p>${t('github.error', 'Impossibile caricare i progetti in questo momento.')}</p>`;
+        uniContainer.innerHTML = errMsg;
+        persContainer.innerHTML = errMsg;
+        if (pubContainer) pubContainer.innerHTML = errMsg;
     }
 }
 
@@ -487,11 +499,12 @@ function initBirthdayBanner() {
         }, 1000);
     }
 
-    // Modal Events
-    openBtn.addEventListener('click', (e) => {
-        // Prevent default if it's an anchor, though it's a span usually
-        e.preventDefault();
-        modal.classList.remove('hidden');
+    // Modal Events (delegated so it keeps working after dynamic i18n updates)
+    banner.addEventListener('click', (e) => {
+        if (e.target.closest('#open-wish-modal')) {
+            e.preventDefault();
+            modal.classList.remove('hidden');
+        }
     });
 
 

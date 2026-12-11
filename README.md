@@ -32,7 +32,7 @@ This repository hosts the source code for my personal portfolio. The project foc
 
 | Page | Description |
 | :--- | :--- |
-| [`index.html`](index.html) | Landing page with hero bio, featured GitHub projects (`FarFromHome`, `SecureNotes`, `Clock`), and section previews. |
+| [`index.html`](index.html) | Landing page with hero bio, featured GitHub projects (`Insieme`, `AvanziZero`), and section previews. |
 | [`about.html`](about.html) | Academic background (B.Sc. in Computer Science, M.Sc. in Data Science & Machine Learning), Erasmus experience, technical/soft skills, and languages. |
 | [`progetti.html`](progetti.html) | Full dynamic repository catalog split into *University Projects*, *Personal Projects*, and *Released Apps* (`Clock`, `Insieme`, `AvanziZero`). |
 | [`fotografia.html`](fotografia.html) | Magazine-style highlights and travel photography organized by country. |

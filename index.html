@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yulia | Portfolio</title>
+    <title data-i18n="title.home">Yulia | Portfolio</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,12 +27,12 @@
                 <a href="index.html">Yulia</a>
             </div>
             <div class="nav-links">
-                <a href="about.html">About</a>
-                <a href="fotografia.html">Fotografia</a>
-                <a href="eventi.html">Eventi</a>
-                <a href="arte.html">Arte</a>
-                <a href="scrittura.html">Scrittura</a>
-                <a href="progetti.html">Progetti</a>
+                <a href="about.html" data-i18n="nav.about">About</a>
+                <a href="fotografia.html" data-i18n="nav.photography">Fotografia</a>
+                <a href="eventi.html" data-i18n="nav.events">Eventi</a>
+                <a href="arte.html" data-i18n="nav.art">Arte</a>
+                <a href="scrittura.html" data-i18n="nav.writing">Scrittura</a>
+                <a href="progetti.html" data-i18n="nav.projects">Progetti</a>
             </div>
         </div>
     </nav>
@@ -42,14 +42,14 @@
         <div class="container fade-in">
             <img src="images/me.jpg" alt="Yulia Portrait" class="hero-img">
             <div class="hero-text">
-                <h2>Chi Sono</h2>
-                <p style="margin-bottom: var(--spacing-md); color: var(--color-text-light); font-size: 1.1rem;">
+                <h2 data-i18n="home.hero.title">Chi Sono</h2>
+                <p data-i18n-html="home.hero.bio" style="margin-bottom: var(--spacing-md); color: var(--color-text-light); font-size: 1.1rem;">
                     Ciao! Sono Yulia, ho <span id="age">--</span> anni e sono una studentessa di informatica
                     appassionata di arte.
                     Fra una vasta cultura letteraria e una forte passione per qualsiasi espressione artistica mi diletto
                     a scrivere righe di codice.
                 </p>
-                <a href="about.html" class="cta-button">Leggi la mia storia &rarr;</a>
+                <a href="about.html" class="cta-button" data-i18n-html="home.hero.cta">Leggi la mia storia &rarr;</a>
             </div>
         </div>
     </section>
@@ -57,20 +57,20 @@
     <!-- Projects Section (Dynamic) -->
     <section id="progetti">
         <div class="container">
-            <h2 class="fade-in">Progetti Recenti</h2>
-            <p class="fade-in" style="margin-bottom: var(--spacing-md); color: var(--color-text-light);">
+            <h2 class="fade-in" data-i18n="home.projects.title">Progetti Recenti</h2>
+            <p class="fade-in" data-i18n="home.projects.subtitle" style="margin-bottom: var(--spacing-md); color: var(--color-text-light);">
                 Alcuni dei miei progetti di codice: le app di cui non sapevi di avere bisogno.
             </p>
 
             <div id="github-projects" class="projects-grid">
                 <!-- Projects will be loaded here by main.js -->
                 <div class="project-card">
-                    <h3>Caricamento progetti...</h3>
+                    <h3 data-i18n="home.projects.loading">Caricamento progetti...</h3>
                 </div>
             </div>
 
             <div class="fade-in" style="text-align: center; margin-top: var(--spacing-md);">
-                <a href="progetti.html" class="cta-button">Vedi tutti i progetti &rarr;</a>
+                <a href="progetti.html" class="cta-button" data-i18n-html="home.projects.cta">Vedi tutti i progetti &rarr;</a>
             </div>
         </div>
     </section>
@@ -78,7 +78,7 @@
     <!-- Section Previews -->
     <section id="explore" style="background-color: var(--color-secondary);">
         <div class="container">
-            <h2 class="fade-in" style="text-align: center; margin-bottom: var(--spacing-lg);">Esplora il mio Mondo</h2>
+            <h2 class="fade-in" data-i18n="home.explore.title" style="text-align: center; margin-bottom: var(--spacing-lg);">Esplora il mio Mondo</h2>
 
             <div class="gallery-grid">
                 <!-- Photography Preview -->
@@ -87,7 +87,7 @@
                     <img src="images/mePic.jpg" alt="Fotografia" loading="lazy">
                     <div
                         style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem; transition: all 0.3s ease; text-align: center;">
-                        <span class="cta-button" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Guarda la galleria
+                        <span class="cta-button" data-i18n-html="home.explore.photoCta" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Guarda la galleria
                             &rarr;</span>
                     </div>
                 </a>
@@ -98,7 +98,7 @@
                     <img src="images/meArte.jpg.jpg" alt="Arte" loading="lazy">
                     <div
                         style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem; transition: all 0.3s ease; text-align: center;">
-                        <span class="cta-button" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Scopri le opere
+                        <span class="cta-button" data-i18n-html="home.explore.artCta" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Scopri le opere
                             &rarr;</span>
                     </div>
                 </a>
@@ -110,7 +110,7 @@
                         loading="lazy">
                     <div
                         style="position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem; transition: all 0.3s ease; text-align: center;">
-                        <span class="cta-button" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Leggi i testi
+                        <span class="cta-button" data-i18n-html="home.explore.writingCta" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Leggi i testi
                             &rarr;</span>
                     </div>
                 </a>
@@ -137,8 +137,7 @@
     <div id="birthday-banner" class="birthday-banner hidden">
         <div class="banner-content">
             <span class="confetti-icon">🎉</span>
-            <p>It's my birthday! <span id="open-wish-modal" class="clickable-link">Click here</span> to wish me happy
-                birthday!</p>
+            <p data-i18n-html="home.birthday.banner">È il mio compleanno! <span id="open-wish-modal" class="clickable-link">Clicca qui</span> per farmi gli auguri!</p>
         </div>
     </div>
 
@@ -157,25 +156,26 @@
         <div class="modal-content fade-in">
             <span id="close-modal" class="close-btn">&times;</span>
             <div class="modal-header">
-                <h2>Make a Wish! 🎂</h2>
-                <p>Grazie per il pensiero! Scrivimi un messaggio.</p>
+                <h2 data-i18n="home.birthday.modalTitle">Esprimi un desiderio! 🎂</h2>
+                <p data-i18n="home.birthday.modalSubtitle">Grazie per il pensiero! Scrivimi un messaggio.</p>
             </div>
 
             <form class="contact-form" action="https://formspree.io/f/xwvbkznd" method="POST">
                 <div class="form-group">
-                    <label for="wisher-email">La tua Email</label>
-                    <input type="email" id="wisher-email" name="email" placeholder="esempio@email.com" required>
+                    <label for="wisher-email" data-i18n="home.birthday.emailLabel">La tua Email</label>
+                    <input type="email" id="wisher-email" name="email" placeholder="esempio@email.com" data-i18n-placeholder="home.birthday.emailPlaceholder" required>
                 </div>
                 <div class="form-group">
-                    <label for="wish-message">Il tuo augurio</label>
-                    <textarea id="wish-message" name="message" placeholder="Tanti auguri Yulia!..." required></textarea>
+                    <label for="wish-message" data-i18n="home.birthday.msgLabel">Il tuo augurio</label>
+                    <textarea id="wish-message" name="message" placeholder="Tanti auguri Yulia!..." data-i18n-placeholder="home.birthday.msgPlaceholder" required></textarea>
                 </div>
-                <button type="submit" class="cta-button">Invia Auguri 🎉</button>
+                <button type="submit" class="cta-button" data-i18n="home.birthday.submit">Invia Auguri 🎉</button>
             </form>
         </div>
     </div>
 
     <!-- Scripts -->
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 
